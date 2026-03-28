@@ -1,4 +1,4 @@
-print("------- 🔐 Password Strenth Analyzer 🔐 -------")
+print("------- 🔐 Password Strength Analyzer 🔐 -------")
 print()
 password=input("enter password : ")
 
